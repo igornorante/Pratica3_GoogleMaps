@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MapsActivity">
+
+    <Button
+        android:id="@+id/itabira_btn"
+        android:layout_width="120dp"
+        android:layout_height="wrap_content"
+        android:text="ITABIRA"
+        android:onClick="mostrar_itabira">
+    </Button>
+
+    <Button
+        android:id="@+id/vicosa_btn"
+        android:layout_width="120dp"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="39dp"
+        android:layout_toRightOf="@+id/itabira_btn"
+        android:text="VIÇOSA"
+        android:onClick="mostrar_vicosa">
+
+    </Button>
+
+    <Button
+        android:id="@+id/dpi_btn"
+        android:layout_width="120dp"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="40dp"
+        android:layout_toRightOf="@+id/vicosa_btn"
+        android:text="DPI"
+        android:onClick="mostrar_dpi">
+    </Button>
+
+    <fragment
+        android:id="@+id/map"
+        android:layout_width="match_parent"
+        android:layout_height="600dp"
+        android:layout_below="@+id/itabira_btn"
+        android:name="com.google.android.gms.maps.SupportMapFragment">
+    </fragment>
+
+    <Button
+        android:id="@+id/usuario_btn"
+        android:layout_width="205dp"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/map"
+        android:text="Minha Localização Atual"
+        android:onClick="mostrar_usuario"
+        >
+
+    </Button>
+
+    <Button
+        android:id="@+id/Voltar_maps"
+        android:layout_width="205dp"
+        android:layout_height="wrap_content"
+        android:layout_toRightOf="@id/usuario_btn"
+        android:layout_below="@id/map"
+        android:text="Voltar"
+        >
+    </Button>
+
+</RelativeLayout>

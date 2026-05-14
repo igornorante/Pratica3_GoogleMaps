@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+    <Button
+        android:id="@+id/Itabira"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Minha Casa na Cidade Natal">
+
+    </Button>
+
+    <Button
+        android:id="@+id/Vicosa"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Minha Casa em Viçosa"
+        android:layout_below="@+id/Itabira"
+        android:layout_marginTop="10dp">
+
+    </Button>
+
+    <Button
+        android:id="@+id/Departamento"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Meu Departamento"
+        android:layout_below="@id/Vicosa"
+        android:layout_marginTop="10dp">
+
+    </Button>
+
+    <Button
+        android:id="@+id/Relatorio"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Relatório"
+        android:layout_below="@id/Departamento"
+        android:layout_marginTop="10dp">
+
+    </Button>
+
+    <Button
+        android:id="@+id/Fechar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Fechar APP"
+        android:layout_below="@id/Relatorio"
+        android:layout_marginTop="10dp">
+
+    </Button>
+
+
+</RelativeLayout>
